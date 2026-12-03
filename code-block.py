@@ -7,7 +7,7 @@ import discord
 from discord import app_commands
 from discord.ext import commands
 
-TOKEN = os.getenv("MTU3ODE0ODM2NTIxMTAxMzIwMQ.G80FMd.GAJR92zFhyx7nA2VXX8eua_bgVeWRdI7LFVoe8")
+TOKEN = os.getenv("MTU3ODE0ODM2NTIxMTAxMzIwMQ.G_Xprb._7zkf_lpV-kK2_Yla8EWcMqKppgyDewRvF6jg8")
 AUDIT_CHANNEL_ID = int(os.getenv("1578149324594880704", "0") or 0)
 
 if not TOKEN:
